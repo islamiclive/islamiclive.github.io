@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Islamic live (SLD) – Community-Projekt auf Solana</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0b1411; color: #eef5f0; line-height: 1.6; padding: 20px; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { text-align: center; padding: 48px 0 32px; }
+    .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: #163329; color: #6ee7b7; font-size: 13px; margin-bottom: 14px; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    .sub { color: #b6c8be; font-size: 17px; }
+    .card { background: #12211c; border: 1px solid #213d33; border-radius: 14px; padding: 20px; margin: 18px 0; }
+    h2 { font-size: 20px; margin-bottom: 10px; color: #6ee7b7; }
+    .ca { display: block; word-break: break-all; background: #0b1411; padding: 12px; border-radius: 8px; font-family: monospace; font-size: 14px; margin: 10px 0; border: 1px solid #213d33; }
+    .btn { display: inline-block; background: #10b981; color: #062118; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 8px; border: none; cursor: pointer; font-size: 15px; margin: 6px 6px 0 0; }
+    .btn-ghost { background: transparent; color: #eef5f0; border: 1px solid #2f5748; }
+    .note { font-size: 14px; color: #9fb5a9; }
+    footer { text-align: center; font-size: 13px; color: #8fa699; padding: 28px 0 12px; }
+    footer a { color: #6ee7b7; margin: 0 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Solana · SLD / SOL</span>
+      <h1>Islamic live ($SLD)</h1>
+      <p class="sub">Unabhängiges Community-Projekt auf Solana.</p>
+      <div style="margin-top: 18px;">
+        <a class="btn" href="https://geckoterminal.com" target="_blank" rel="noopener">Chart auf GeckoTerminal</a>
+        <a class="btn btn-ghost" href="https://solscan.io" target="_blank" rel="noopener">Auf Solscan prüfen</a>
+      </div>
+    </header>
+    <section class="card" id="contract">
+      <h2>Offizielle Token-Adresse (Solana)</h2>
+      <p class="note">Prüfe vor jeder Interaktion immer die vollständige Adresse.</p>
+      <code class="ca" id="ca-text">4gTur59iAae4BjCGgiodAe8umBS5FpUVVprLpkYorion</code>
+      <button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('ca-text').innerText); this.innerText='Kopiert';">Adresse kopieren</button>
+    </section>
+    <section class="card">
+      <h2>Über das Projekt</h2>
+      <p>Islamic live (SLD) ist ein unabhängiges Community-Projekt im Solana-Netzwerk (Handelspaar SLD/SOL). Alle aktuellen Pool- und Handelsdaten sind direkt öffentlich auf der Blockchain einsehbar.</p>
+    </section>
+    <section class="card">
+      <h2>Risikohinweis</h2>
+      <p class="note">Diese Website dient ausschließlich der allgemeinen Information und stellt keine Anlage-, Finanz- oder Rechtsberatung dar. Krypto-Token auf dezentralen Börsen unterliegen sehr starken Kursschwankungen bis hin zum Totalverlust.</p>
+    </section>
+    <section class="card" id="impressum">
+      <h2>Impressum</h2>
+      <p class="note">Suat Polat · Musterstraße 1 · 71083 Herrenberg · E-Mail: su.polat@t-online.de (vor Veröffentlichung durch deine echte Anschrift ersetzen).</p>
+    </section>
+    <section class="card" id="datenschutz">
+      <h2>Datenschutz</h2>
+      <p class="note">Diese Seite nutzt keine eigenen Analyse-Cookies oder Wallet-Verbindungen. Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Server-Logdaten (z. B. IP-Adresse und Zeitpunkt).</p>
+    </section>
+    <footer>
+      <a href="#impressum">Impressum</a>
+      <a href="#datenschutz">Datenschutz</a>
+      <p style="margin-top: 8px;">© 2026 Islamic live (SLD) · islamiclive.de</p>
+    </footer>
+  </div>
+</body>
+</html>
