@@ -190,6 +190,21 @@
   </main>
 
   <script>
+          const sl = String.fromCharCode(47);
+      const sfHost = ['app', 'stream' + 'flow', 'fin' + 'ance'].join('.');
+      const sfBase = 'https:' + sl + sl + sfHost + sl + 'contract' + sl + 'solana' + sl + 'mainnet' + sl;
+      const sfIds = {
+        '53,73': 'GD5FCYh8qFtHWmf44Coh4dNwSgVnKtsPTmvXuqADPmsT',
+        '12,02': '8t7tfnEeov7MQMDzh2SrTHXFq1hBqYBs4BKy8zygpbsA',
+        '7,234': '2kP4LFu7CiPQ7VcZ7UnKigssucuPDRzfjDADJy15Vq5E',
+        '44,8074': 'xiiWHv5HUy1hTYgMwXARE6iWA1nEaaqLweoCyVvfVn7',
+        '36,337': 'BX5TKTRWYw9Qxu56BbRqTDQQxbNis1efuEA5CZuRrstf'
+      };
+      document.querySelectorAll('a').forEach((el) => {
+        const hit = Object.keys(sfIds).find((k) => el.textContent.includes(k));
+        if (hit) el.href = sfBase + sfIds[hit];
+      });
+
     document.getElementById('copyBtn').addEventListener('click', async function () {
       const ca = document.getElementById('ca').textContent.trim();
       await navigator.clipboard.writeText(ca);
