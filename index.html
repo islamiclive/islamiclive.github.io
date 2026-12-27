@@ -72,7 +72,34 @@
     </section>
   </main>
 
-  <script>
+  <script    const proto = 'https:' + String.fromCharCode(47, 47);
+    const mint = document.getElementById('ca').textContent.trim();
+    const lockBase = proto + 'app' + '.streamflow' + '.finance/contract/solana/mainnet/';
+
+    const lockByLabel = {
+      '53,73 $SgUvtP': 'GD5FCYh8qFtHWmf44Coh4dNwSgVnKtsPTmvXuqADPmsT',
+      '12,02 $SgUvtP': '8t7tfnEeov7MQMDzh2SrTHXFq1hBqYBs4BKy8zygpbsA',
+      '7,234 $SgUvtP': '2kP4LFu7CiPQ7VcZ7UnKigssucuPDRzfjDADJy15Vq5E',
+      '44,8074 Mio. $SLD': 'xiiWHv5HUy1hTYgMwXARE6iWA1nEaaqLweoCyVvfVn7',
+      '36,337 Mio. $SLD': 'BX5TKTRWYw9Qxu56BbRqTDQQxbNis1efuEA5CZuRrstf'
+    };
+
+    const urlByLabel = {
+      'X (@islamicliv)': proto + 'x' + '.com/islamicliv',
+      'Raydium: SLD / SOL': proto + 'raydium' + '.io/swap/?inputMint=sol&outputMint=' + mint,
+      'Solscan Token': proto + 'solscan' + '.io/token/' + mint,
+      'RugCheck': proto + 'rugcheck' + '.xyz/tokens/' + mint
+    };
+
+    document.querySelectorAll('a').forEach((link) => {
+      const label = link.textContent.replace(/\s+/g, ' ').trim();
+      if (lockByLabel[label]) {
+        link.href = lockBase + lockByLabel[label];
+      } else if (urlByLabel[label]) {
+        link.href = urlByLabel[label];
+      }
+    });
+
     const btn = document.getElementById('copyBtn');
     const addr = document.getElementById('ca').textContent.trim();
     btn.addEventListener('click', async () => {
