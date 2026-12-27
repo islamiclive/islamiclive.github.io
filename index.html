@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Islamic live (SLD) – Community-Projekt</title>
+  <title>Islamic live ($SLD) – Community-Projekt auf Solana</title>
+  <meta name="description" content="Islamic live ($SLD) – Eigenständiges Community-Projekt auf Solana (SLD/SOL). Ruhiger Aufbau, offene On-Chain-Daten und klare Risikohinweise.">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -35,6 +36,8 @@
     }
     h2 { font-size: 20px; color: #39d98a; margin-bottom: 10px; }
     .card p + p { margin-top: 12px; }
+    .card ul { padding-left: 18px; }
+    .card li + li { margin-top: 6px; }
     .ca {
       display: block;
       word-break: break-all;
@@ -79,55 +82,65 @@
     <header>
       <div class="badge">Solana · SLD / SOL</div>
       <h1>Islamic live ($SLD)</h1>
-      <p class="sub">Unabhängiges Community-Projekt auf Solana.</p>
+      <p class="sub">Eigenständiges Community-Projekt auf Solana. Ruhiger Aufbau, offene On-Chain-Daten und klare Risikohinweise.</p>
       <a class="btn" href="https://geckoterminal.com" target="_blank" rel="noopener noreferrer">Chart auf GeckoTerminal</a>
       <a class="btn btn-ghost" href="https://solscan.io" target="_blank" rel="noopener noreferrer">Auf Solscan prüfen</a>
+      <a class="btn btn-ghost" href="https://x.com" target="_blank" rel="noopener noreferrer">X (@islamicliv)</a>
+      <a class="btn btn-ghost" href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a>
     </header>
 
     <div class="card">
       <h2>Offizielle Token-Adresse (Solana)</h2>
-      <p class="note">Prüfe vor jeder Interaktion immer die vollständige Adresse.</p>
+      <p class="note">Vor jedem Schritt bitte die komplette Mint-Adresse abgleichen.</p>
       <code class="ca" id="ca">4gTur59iAae4BjCGgiodAe8umBS5FpUVVprLpkYorion</code>
-      <button class="btn" type="button" onclick="navigator.clipboard.writeText(document.getElementById('ca').textContent).then(() => { this.textContent = 'Kopiert'; })">Adresse kopieren</button>
+      <button class="btn" type="button" id="copyBtn">Adresse kopieren</button>
     </div>
 
     <div class="card">
-      <h2>Über das Projekt</h2>
-      <p>
-        Islamic live ($SLD) ist ein unabhängiges Community-Projekt im
-        Solana-Netzwerk (Handelspaar SLD/SOL). Aus unserer Sicht ist der
-        Glaube die rechte Hand Gottes und soll in seiner Bedeutung und
-        Verantwortung dem Staat auf Augenhöhe gegenüberstehen.
-      </p>
-      <p>
-        Dieses Leitbild beschreibt unsere persönliche Wertvorstellung – das
-        Projekt übt keine staatlichen Befugnisse aus. Alle aktuellen Pool-
-        und Handelsdaten sind direkt öffentlich auf der Blockchain einsehbar.
-      </p>
+      <h2>Wofür das Projekt steht</h2>
+      <p>Hinter $SLD steht eine freie Gruppe im Solana-Ökosystem, gehandelt im Paar SLD / SOL bei Raydium. Wer den Token hält, bekommt damit weder Anteile an Gewinnen noch Mitspracherechte oder zugesagte Erträge – gedacht ist er rein für den Austausch untereinander.</p>
+      <p>Unser Kompass ist persönlich geprägt: Für uns wirkt der Glaube wie Gottes rechte Hand und trägt gegenüber staatlicher Ordnung dasselbe Gewicht und dieselbe Verantwortung. Hoheitliche Aufgaben nimmt die Gruppe nicht wahr; ebenso wenig besteht eine Verbindung zu Ämtern oder ähnlich benannten Token.</p>
+      <p>Beim Tempo halten wir es bewusst bedacht – wie ein Kind, das beim Spielen eine Stufe nach der anderen nimmt. Wer überhastet in die Baumkrone steigt, verliert rasch den Halt. Da ein junger Token mit dünner Liquidität schon bei kleinen Orders stark ausschlägt, gehen uns Ruhe, Augenmaß und prüfbare Daten vor.</p>
     </div>
 
     <div class="card">
-      <h2>Risikohinweis</h2>
-      <p>
-        Diese Website dient ausschließlich der allgemeinen Information und stellt
-        keine Anlage-, Finanz- oder Rechtsberatung dar. Krypto-Token auf
-        dezentralen Börsen unterliegen sehr starken Kursschwankungen bis hin zum
-        Totalverlust.
-      </p>
+      <h2>Schrittweise mitbauen</h2>
+      <p>Gefragt sind Leute mit langem Atem, die nicht bloß vom Rand zusehen, sondern Stück für Stück anpacken. Vor Augen haben wir ein beständiges Zuhause für die Gruppe – vergleichbar mit einem selbst gemauerten Dach, das Reihe um Reihe wächst.</p>
+      <p>Gemeint ist damit rein der Zusammenhalt rund um $SLD, ausdrücklich kein Grundbesitz, kein Eigentumstitel und kein Zahlungsanspruch. Jede Beteiligung geschieht freiwillig und im Bewusstsein der Risiken junger Solana-Token.</p>
     </div>
 
     <div class="card">
-      <h2>Datenschutz</h2>
-      <p>
-        Diese Seite nutzt keine eigenen Analyse-Cookies oder
-        Wallet-Verbindungen. Beim Aufruf verarbeitet der Hosting-Anbieter
-        technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse und Zeitpunkt).
-      </p>
+      <h2>Eckdaten</h2>
+      <ul>
+        <li><strong>Chain:</strong> Solana</li>
+        <li><strong>Pool:</strong> SLD / SOL (Raydium CPMM)</li>
+        <li><strong>Web:</strong> islamiclive.de</li>
+        <li><strong>X:</strong> @islamicliv</li>
+        <li><strong>Telegram:</strong> t.me/islamiclivetr</li>
+      </ul>
     </div>
 
-    <footer>
-      Islamic live ($SLD) · islamiclive.de
-    </footer>
+    <div class="card">
+      <h2>Hinweise zu Daten und Risiko</h2>
+      <p>Eigene Tracking-Cookies oder Wallet-Logins bindet die Seite nicht ein; technisch bedingte Zugriffsdaten wie IP-Adresse und Uhrzeit fallen beim Hoster an.</p>
+      <p>Alle Angaben dienen rein der allgemeinen Orientierung und ersetzen weder Finanz-, Steuer- noch Rechtsrat oder eine Kaufempfehlung. Kleine Token mit wenig Liquidität schwanken heftig, bis hin zum kompletten Verlust des Einsatzes.</p>
+    </div>
+
+    <footer>Islamic live ($SLD) · islamiclive.de</footer>
   </div>
+
+  <script>
+    const copyBtn = document.getElementById('copyBtn');
+    const mint = document.getElementById('ca').textContent.trim();
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(mint);
+        copyBtn.textContent = 'Kopiert';
+        setTimeout(() => { copyBtn.textContent = 'Adresse kopieren'; }, 2000);
+      } catch {
+        copyBtn.textContent = 'Bitte manuell kopieren';
+      }
+    });
+  </script>
 </body>
 </html>
