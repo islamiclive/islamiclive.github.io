@@ -1,84 +1,50 @@
 <!doctype html>
 <html lang="de" translate="no">
 <head>
-  <meta charset="utf-8" />f79081facd534aac41c4e3daf20b6c7709cf11a6
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Islamic Live ($SLD)</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      margin: 0;
       padding: 16px;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: #07130e;
       color: #e6f4ee;
-      line-height: 1.6;
+      line-height: 1.55;
     }
-    .wrap {
-      max-width: 680px;
-      margin: 0 auto 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 10px 14px;
+    .wrap { max-width: 640px; margin: 0 auto 28px; display: grid; gap: 14px; }
+    .nav, .card, .box {
       background: #0e241d;
       border: 1px solid #1e4236;
       border-radius: 14px;
-      font-size: 0.9rem;
+      padding: 14px 16px;
     }
-    .nav a {
-      color: #a6bfb5;
-      text-decoration: none;
-      padding: 4px 8px;
-      border-radius: 8px;
-    }
-    .card {
-      background: #0e241d;
-      border: 1px solid #1e4236;
-      border-radius: 18px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .box {
-      background: #0a1d17;
-      border: 1px solid #1e4236;
-      border-radius: 14px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    h1 { font-size: 1.6rem; color: #ffffff; line-height: 1.25; }
-    h2 { font-size: 1.2rem; color: #32c987; line-height: 1.3; }
-    h3 { font-size: 1rem; color: #ffffff; }
-    p, li { color: #a6bfb5; font-size: 0.95rem; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.9rem; }
+    .nav a { color: #a6bfb5; text-decoration: none; }
+    .card, .box { display: grid; gap: 10px; }
+    .box { background: #0a1d17; border-radius: 12px; padding: 12px 14px; gap: 8px; }
+    h1 { font-size: 1.5rem; color: #fff; }
+    h2 { font-size: 1.15rem; color: #32c987; }
+    h3 { font-size: 0.96rem; color: #fff; }
+    p, li { color: #a6bfb5; font-size: 0.93rem; }
     strong { color: #e6f4ee; }
-    ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
-    a.link { color: #32c987; text-decoration: underline; text-underline-offset: 3px; }
+    ul { padding-left: 18px; display: grid; gap: 6px; }
+    a.link { color: #32c987; text-underline-offset: 3px; }
     .addr {
       background: #06100c;
       border: 1px solid #1e4236;
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.88rem;
-      word-break: break-all;
-      color: #e6f4ee;
-    }
-    .row { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn {
-      display: inline-block;
-      padding: 10px 16px;
       border-radius: 10px;
-      font-size: 0.92rem;
+      padding: 10px 12px;
+      font: 0.86rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      word-break: break-all;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
@@ -86,39 +52,26 @@
       background: #143027;
       color: #e6f4ee;
     }
-    .btn-main {
-      background: #32c987;
-      color: #062116;
-      border-color: #32c987;
-    }
+    .btn-main { background: #32c987; color: #062116; border-color: #32c987; }
     .note {
       background: #1d2818;
       border: 1px solid #556b2f;
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 0.9rem;
-      color: #dce6d2;
-    }
-    .pillar {
-      background: #06100c;
-      border: 1px solid #1e4236;
       border-radius: 10px;
       padding: 10px 12px;
-      font-size: 0.93rem;
-      color: #a6bfb5;
+      font-size: 0.88rem;
+      color: #dce6d2;
     }
-    .pillar strong { display: block; margin-bottom: 2px; }
-    .status { font-size: 0.85rem; color: #32c987; min-height: 1.2em; }
-    footer { text-align: center; font-size: 0.82rem; color: #a6bfb5; }
+    .status { font-size: 0.84rem; color: #32c987; min-height: 1.1em; }
+    footer { text-align: center; font-size: 0.8rem; color: #a6bfb5; }
   </style>
 </head>
 <body>
   <main class="wrap">
     <nav class="nav" aria-label="Navigation">
       <a href="#start">Start</a>
-      <a href="#islam">Über den Islam</a>
-      <a href="#transparenz">Transparenz &amp; Sperren</a>
-      <a href="#kontakt">Kontakt &amp; Datenschutz</a>
+      <a href="#islam">Islam</a>
+      <a href="#transparenz">Sperren</a>
+      <a href="#kontakt">Kontakt</a>
     </nav>
 
     <section id="start" class="card">
@@ -127,40 +80,33 @@
       <div class="addr" id="ca">4gTur59iAae4BjCGgiodAe8umBS5FpUVVLpkYorion</div>
       <div class="row">
         <button type="button" class="btn btn-main" id="copy">Adresse kopieren</button>
-        <a class="btn" href="https://solscan.io" target="_blank" rel="noopener noreferrer">On-Chain prüfen</a>
+        <a class="btn" href="https://solscan.io" target="_blank" rel="noopener noreferrer">Solscan</a>
         <a class="btn" href="https://x.com" target="_blank" rel="noopener noreferrer">X (@islamicliv)</a>
       </div>
       <div class="status" id="status" role="status" aria-live="polite"></div>
       <div class="note">
-        <strong>Hinweis:</strong> $SLD ist ein kleines Community-Projekt mit sehr geringer Liquidität und starken Kursschwankungen bis hin zum Totalverlust. Keine Anlage-, Steuer- oder Rechtsberatung und kein religiöses Gutachten (<em>Fatwa</em>).
+        <strong>Hinweis:</strong> Kleines Community-Projekt mit geringer Liquidität und Risiko bis zum Totalverlust. Keine Anlage-, Steuer- oder Rechtsberatung und keine <em>Fatwa</em>.
       </div>
     </section>
 
     <section id="islam" class="card">
-      <h2>Über den Islam – eine kurze Vorstellung</h2>
+      <h2>Über den Islam</h2>
       <p>
-        Der <strong>Islam</strong> ist eine monotheistische Weltreligion. Das arabische Wort bedeutet sinngemäß
-        <em>Hingabe an Gott</em> und ist eng mit <em>Salam</em> (Frieden) verwandt. Im Mittelpunkt steht der
-        Glaube an den einen Gott (arabisch: <strong>Allah</strong>) und an <strong>Muhammad</strong> (Friede sei mit ihm)
-        als letzten Gesandten in der Reihe der Propheten, zu der auch Abraham (Ibrahim), Moses (Musa) und Jesus (Isa) zählen.
+        Der <strong>Islam</strong> (sinngemäß <em>Hingabe an Gott</em>, verwandt mit <em>Salam</em> / Frieden) ist der Glaube an den einen Gott (<strong>Allah</strong>) und <strong>Muhammad</strong> (Friede sei mit ihm) als letzten Propheten nach u. a. Abraham, Moses und Jesus.
       </p>
       <div class="box">
-        <h3>Die fünf Säulen des Islam</h3>
-        <div class="pillar"><strong>1. Glaubensbekenntnis (Schahada)</strong>Bekenntnis zu dem einen Gott und zu Muhammad als seinem Gesandten.</div>
-        <div class="pillar"><strong>2. Gebet (Salah)</strong>Fünf tägliche Gebete für Dankbarkeit, Besinnung und innere Ruhe.</div>
-        <div class="pillar"><strong>3. Pflichtabgabe (Zakah)</strong>Jährliche Abgabe eines festgelegten Vermögensanteils für Bedürftige.</div>
-        <div class="pillar"><strong>4. Fasten im Ramadan (Saum)</strong>Verzicht auf Essen und Trinken von der Morgendämmerung bis zum Sonnenuntergang im Ramadan.</div>
-        <div class="pillar"><strong>5. Pilgerfahrt (Haddsch)</strong>Einmalige Reise nach Mekka, sofern Gesundheit und Mittel es erlauben.</div>
+        <h3>Die fünf Säulen</h3>
+        <ul>
+          <li><strong>Schahada:</strong> Bekenntnis zu dem einen Gott und Muhammad als Gesandtem.</li>
+          <li><strong>Salah:</strong> Fünf tägliche Gebete.</li>
+          <li><strong>Zakah:</strong> Jährliche Pflichtabgabe für Bedürftige.</li>
+          <li><strong>Saum:</strong> Fasten im Ramadan von Morgendämmerung bis Sonnenuntergang.</li>
+          <li><strong>Haddsch:</strong> Pilgerfahrt nach Mekka, sofern möglich.</li>
+        </ul>
       </div>
-      <div class="box">
-        <h3>Koran, Alltag und Umgang mit Geld</h3>
-        <p>
-          Heilige Schrift ist der <strong>Koran</strong>, ergänzt durch die Überlieferungen des Propheten (<em>Sunna</em>).
-          Im Alltag stehen Ehrlichkeit, Verlässlichkeit, Respekt und soziale Verantwortung im Vordergrund.
-          In Wirtschaftsfragen gelten Zinsen (<em>Riba</em>), Betrug und übermäßige, undurchsichtige Spekulation
-          (<em>Gharar</em>) als problematisch; Krypto-Tokens werden von Gelehrten weltweit unterschiedlich beurteilt.
-        </p>
-      </div>
+      <p>
+        Grundlage sind <strong>Koran</strong> und <em>Sunna</em>. Zinsen (<em>Riba</em>), Betrug und undurchsichtige Spekulation (<em>Gharar</em>) gelten als problematisch; Krypto-Tokens werden von Gelehrten unterschiedlich beurteilt.
+      </p>
     </section>
 
     <section id="transparenz" class="card">
@@ -176,52 +122,44 @@
       <div class="box">
         <h3>LP-Sperre bis 01.12.2027 (72,984 $SgUvtP)</h3>
         <ul>
-          <li><a class="link" href="DEIN_LOCK_LINK_LP_1" target="_blank" rel="noopener noreferrer">53,73 $SgUvtP</a></li>
-          <li><a class="link" href="DEIN_LOCK_LINK_LP_2" target="_blank" rel="noopener noreferrer">12,02 $SgUvtP</a></li>
-          <li><a class="link" href="DEIN_LOCK_LINK_LP_3" target="_blank" rel="noopener noreferrer">7,234 $SgUvtP</a></li>
+          <li>53,73 $SgUvtP</li>
+          <li>12,02 $SgUvtP</li>
+          <li>7,234 $SgUvtP</li>
         </ul>
       </div>
       <div class="box">
         <h3>Token-Sperre bis 01.12.2027 (81,1444 Mio. $SLD)</h3>
         <ul>
-          <li><a class="link" href="DEIN_LOCK_LINK_SLD_1" target="_blank" rel="noopener noreferrer">44,8074 Mio. $SLD</a></li>
-          <li><a class="link" href="DEIN_LOCK_LINK_SLD_2" target="_blank" rel="noopener noreferrer">36,337 Mio. $SLD</a></li>
+          <li>44,8074 Mio. $SLD</li>
+          <li>36,337 Mio. $SLD</li>
         </ul>
       </div>
     </section>
 
     <section id="kontakt" class="card">
       <h2>Kontakt &amp; Datenschutz</h2>
-      <div class="box">
-        <p>
-          E-Mail: <a class="link" href="mailto:kontakt@islamiclive.de">kontakt@islamiclive.de</a><br />
-          X: <a class="link" href="https://x.com" target="_blank" rel="noopener noreferrer">@islamicliv</a>
-        </p>
-      </div>
-      <div class="box">
-        <p>
-          Keine Analyse- oder Werbe-Cookies. GitHub Pages verarbeitet technisch notwendige Verbindungsdaten
-          (Art. 6 Abs. 1 lit. f DSGVO). Anfragen per E-Mail werden nur zur Bearbeitung genutzt. Dir stehen die
-          DSGVO-Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch sowie ein
-          Beschwerderecht beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit
-          Baden-Württemberg (LfDI BW) zu.
-        </p>
-      </div>
+      <p>
+        E-Mail: <a class="link" href="mailto:kontakt@islamiclive.de">kontakt@islamiclive.de</a> ·
+        X: <a class="link" href="https://x.com" target="_blank" rel="noopener noreferrer">@islamicliv</a>
+      </p>
+      <p>
+        Keine Analyse- oder Werbe-Cookies. GitHub Pages verarbeitet technisch notwendige Verbindungsdaten (Art. 6 Abs. 1 lit. f DSGVO). E-Mail-Anfragen dienen nur der Bearbeitung. Es gelten die DSGVO-Rechte sowie das Beschwerderecht beim LfDI BW.
+      </p>
     </section>
 
-    <footer>Islamic Live ($SLD) · Unabhängige Community-Seite ohne Anlageberatung</footer>
+    <footer>Islamic Live ($SLD) · Unabhängige Community-Seite</footer>
   </main>
 
   <script>
-    const copyBtn = document.getElementById("copy");
-    const statusEl = document.getElementById("status");
-    const caText = document.getElementById("ca").textContent.trim();
-    copyBtn.addEventListener("click", async () => {
+    const btn = document.getElementById("copy");
+    const status = document.getElementById("status");
+    const ca = document.getElementById("ca").textContent.trim();
+    btn.addEventListener("click", async () => {
       try {
-        await navigator.clipboard.writeText(caText);
-        statusEl.textContent = "Adresse kopiert.";
+        await navigator.clipboard.writeText(ca);
+        status.textContent = "Adresse kopiert.";
       } catch {
-        statusEl.textContent = "Bitte Adresse manuell kopieren.";
+        status.textContent = "Bitte Adresse manuell kopieren.";
       }
     });
   </script>
