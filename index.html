@@ -1,167 +1,89 @@
 <!doctype html>
 <html lang="de" translate="no">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Islamic Live ($SLD)</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      padding: 16px;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #07130e;
-      color: #e6f4ee;
-      line-height: 1.55;
-    }
-    .wrap { max-width: 640px; margin: 0 auto 28px; display: grid; gap: 14px; }
-    .nav, .card, .box {
-      background: #0e241d;
-      border: 1px solid #1e4236;
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
-    .nav { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.9rem; }
-    .nav a { color: #a6bfb5; text-decoration: none; }
-    .card, .box { display: grid; gap: 10px; }
-    .box { background: #0a1d17; border-radius: 12px; padding: 12px 14px; gap: 8px; }
-    h1 { font-size: 1.5rem; color: #fff; }
-    h2 { font-size: 1.15rem; color: #32c987; }
-    h3 { font-size: 0.96rem; color: #fff; }
-    p, li { color: #a6bfb5; font-size: 0.93rem; }
-    strong { color: #e6f4ee; }
-    ul { padding-left: 18px; display: grid; gap: 6px; }
-    a.link { color: #32c987; text-underline-offset: 3px; }
-    .addr {
-      background: #06100c;
-      border: 1px solid #1e4236;
-      border-radius: 10px;
-      padding: 10px 12px;
-      font: 0.86rem/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      word-break: break-all;
-    }
-    .row { display: flex; flex-wrap: wrap; gap: 8px; }
-    .btn {
-      padding: 9px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid #1e4236;
-      background: #143027;
-      color: #e6f4ee;
-    }
-    .btn-main { background: #32c987; color: #062116; border-color: #32c987; }
-    .note {
-      background: #1d2818;
-      border: 1px solid #556b2f;
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 0.88rem;
-      color: #dce6d2;
-    }
-    .status { font-size: 0.84rem; color: #32c987; min-height: 1.1em; }
-    footer { text-align: center; font-size: 0.8rem; color: #a6bfb5; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{padding:16px;font:15px/1.5 system-ui,sans-serif;background:#07130e;color:#e6f4ee}
+    main{max-width:600px;margin:0 auto;display:grid;gap:12px}
+    section{background:#0e241d;border:1px solid #1e4236;border-radius:12px;padding:14px;display:grid;gap:8px}
+    h1{font-size:1.4rem;color:#fff}
+    h2{font-size:1.05rem;color:#32c987}
+    p,li{color:#a6bfb5}
+    ul{padding-left:18px;display:grid;gap:6px}
+    a{color:#32c987;text-underline-offset:3px}
+    .ca{background:#06100c;border:1px solid #1e4236;border-radius:8px;padding:9px;font:13px/1.4 ui-monospace,monospace;word-break:break-all;color:#e6f4ee}
+    button{justify-self:start;padding:8px 14px;border:0;border-radius:8px;background:#32c987;color:#062116;font-weight:600;cursor:pointer}
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <nav class="nav" aria-label="Navigation">
-      <a href="#start">Start</a>
-      <a href="#islam">Islam</a>
-      <a href="#transparenz">Sperren</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
+<main>
+  <section>
+    <h1>Islamic Live ($SLD)</h1>
+    <p>Unabhängige Solana-Community (SLD/SOL) ohne Renditeversprechen. Geringe Liquidität, Risiko bis Totalverlust; keine Anlageberatung und keine <em>Fatwa</em>.</p>
+    <div class="ca" id="ca">4gTur59iAae4BjCGgiodAe8umBS5FpUVVLpkYorion</div>
+    <button type="button" id="cp">Adresse kopieren</button>
+    <p id="st" role="status" aria-live="polite"></p>
+  </section>
 
-    <section id="start" class="card">
-      <h1>Islamic Live ($SLD)</h1>
-      <p>Unabhängige Community auf Solana (SLD/SOL) – ohne Renditeversprechen.</p>
-      <div class="addr" id="ca">4gTur59iAae4BjCGgiodAe8umBS5FpUVVLpkYorion</div>
-      <div class="row">
-        <button type="button" class="btn btn-main" id="copy">Adresse kopieren</button>
-        <a class="btn" href="https://solscan.io" target="_blank" rel="noopener noreferrer">Solscan</a>
-        <a class="btn" href="https://x.com" target="_blank" rel="noopener noreferrer">X (@islamicliv)</a>
-      </div>
-      <div class="status" id="status" role="status" aria-live="polite"></div>
-      <div class="note">
-        <strong>Hinweis:</strong> Kleines Community-Projekt mit geringer Liquidität und Risiko bis zum Totalverlust. Keine Anlage-, Steuer- oder Rechtsberatung und keine <em>Fatwa</em>.
-      </div>
-    </section>
+  <section>
+    <h2>Links</h2>
+    <ul>
+      <li><a id="ray" target="_blank" rel="noopener noreferrer">Raydium: SLD / SOL</a></li>
+      <li><a id="sol" target="_blank" rel="noopener noreferrer">Solscan Token</a></li>
+      <li><a id="rug" target="_blank" rel="noopener noreferrer">RugCheck</a></li>
+      <li><a id="xp" target="_blank" rel="noopener noreferrer">X (@islamicliv)</a></li>
+    </ul>
+  </section>
 
-    <section id="islam" class="card">
-      <h2>Über den Islam</h2>
-      <p>
-        Der <strong>Islam</strong> (sinngemäß <em>Hingabe an Gott</em>, verwandt mit <em>Salam</em> / Frieden) ist der Glaube an den einen Gott (<strong>Allah</strong>) und <strong>Muhammad</strong> (Friede sei mit ihm) als letzten Propheten nach u. a. Abraham, Moses und Jesus.
-      </p>
-      <div class="box">
-        <h3>Die fünf Säulen</h3>
-        <ul>
-          <li><strong>Schahada:</strong> Bekenntnis zu dem einen Gott und Muhammad als Gesandtem.</li>
-          <li><strong>Salah:</strong> Fünf tägliche Gebete.</li>
-          <li><strong>Zakah:</strong> Jährliche Pflichtabgabe für Bedürftige.</li>
-          <li><strong>Saum:</strong> Fasten im Ramadan von Morgendämmerung bis Sonnenuntergang.</li>
-          <li><strong>Haddsch:</strong> Pilgerfahrt nach Mekka, sofern möglich.</li>
-        </ul>
-      </div>
-      <p>
-        Grundlage sind <strong>Koran</strong> und <em>Sunna</em>. Zinsen (<em>Riba</em>), Betrug und undurchsichtige Spekulation (<em>Gharar</em>) gelten als problematisch; Krypto-Tokens werden von Gelehrten unterschiedlich beurteilt.
-      </p>
-    </section>
+  <section>
+    <h2>LP-Sperre bis 01.12.2027 (72,984 $SgUvtP)</h2>
+    <ul>
+      <li><a data-id="GD5FCYh8qFtHWmf44Coh4dNwSgVnKtsPTmvXuqADPmsT" target="_blank" rel="noopener noreferrer">53,73 $SgUvtP</a></li>
+      <li><a data-id="8t7tfnEeov7MQMDzh2SrTHXFq1hBqYBs4BKy8zygpbsA" target="_blank" rel="noopener noreferrer">12,02 $SgUvtP</a></li>
+      <li><a data-id="2kP4LFu7CiPQ7VcZ7UnKigssucuPDRzfjDADJy15Vq5E" target="_blank" rel="noopener noreferrer">7,234 $SgUvtP</a></li>
+    </ul>
+    <h2>Token-Sperre bis 01.12.2027 (81,1444 Mio. $SLD)</h2>
+    <ul>
+      <li><a data-id="BX5TKTRWYw9Qxu56BbRqTDQQxbNis1efuEA5CZuRrstf" target="_blank" rel="noopener noreferrer">44,8074 Mio. $SLD</a></li>
+      <li><a data-id="xiiWHv5HUy1hTYgMwXARE6iWA1nEaaqLweoCyVvfVn7" target="_blank" rel="noopener noreferrer">36,337 Mio. $SLD</a></li>
+    </ul>
+  </section>
 
-    <section id="transparenz" class="card">
-      <h2>Transparenz &amp; Sperren</h2>
-      <div class="box">
-        <h3>Pool &amp; Checks</h3>
-        <ul>
-          <li><a class="link" href="https://raydium.io" target="_blank" rel="noopener noreferrer">Raydium: SLD / SOL</a></li>
-          <li><a class="link" href="https://solscan.io" target="_blank" rel="noopener noreferrer">Solscan Token</a></li>
-          <li><a class="link" href="https://rugcheck.xyz" target="_blank" rel="noopener noreferrer">RugCheck</a></li>
-        </ul>
-      </div>
-      <div class="box">
-        <h3>LP-Sperre bis 01.12.2027 (72,984 $SgUvtP)</h3>
-        <ul>
-          <li>53,73 $SgUvtP</li>
-          <li>12,02 $SgUvtP</li>
-          <li>7,234 $SgUvtP</li>
-        </ul>
-      </div>
-      <div class="box">
-        <h3>Token-Sperre bis 01.12.2027 (81,1444 Mio. $SLD)</h3>
-        <ul>
-          <li>44,8074 Mio. $SLD</li>
-          <li>36,337 Mio. $SLD</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="kontakt" class="card">
-      <h2>Kontakt &amp; Datenschutz</h2>
-      <p>
-        E-Mail: <a class="link" href="mailto:kontakt@islamiclive.de">kontakt@islamiclive.de</a> ·
-        X: <a class="link" href="https://x.com" target="_blank" rel="noopener noreferrer">@islamicliv</a>
-      </p>
-      <p>
-        Keine Analyse- oder Werbe-Cookies. GitHub Pages verarbeitet technisch notwendige Verbindungsdaten (Art. 6 Abs. 1 lit. f DSGVO). E-Mail-Anfragen dienen nur der Bearbeitung. Es gelten die DSGVO-Rechte sowie das Beschwerderecht beim LfDI BW.
-      </p>
-    </section>
-
-    <footer>Islamic Live ($SLD) · Unabhängige Community-Seite</footer>
-  </main>
-
-  <script>
-    const btn = document.getElementById("copy");
-    const status = document.getElementById("status");
-    const ca = document.getElementById("ca").textContent.trim();
-    btn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(ca);
-        status.textContent = "Adresse kopiert.";
-      } catch {
-        status.textContent = "Bitte Adresse manuell kopieren.";
-      }
-    });
-  </script>
+  <section>
+    <h2>Kontakt &amp; Datenschutz</h2>
+    <p><a href="mailto:kontakt@islamiclive.de">kontakt@islamiclive.de</a></p>
+    <p>Keine Tracking-Cookies. Technisch nötige Verbindungsdaten über GitHub Pages (Art. 6 Abs. 1 lit. f DSGVO). Es gelten die DSGVO-Rechte und das Beschwerderecht beim LfDI BW.</p>
+  </section>
+</main>
+<script>
+  const caEl = document.getElementById("ca");
+  const ca = caEl.textContent.trim();
+  const s = String.fromCharCode(47);
+  const p = "https:" + s + s;
+  document.getElementById("ray").href = p + ["raydium.io", "swap", "?inputMint=sol&outputMint=" + ca].join(s);
+  document.getElementById("sol").href = p + ["solscan.io", "token", ca].join(s);
+  document.getElementById("rug").href = p + ["rugcheck.xyz", "tokens", ca].join(s);
+  document.getElementById("xp").href = p + ["x.com", "islamicliv"].join(s);
+  document.querySelectorAll("[data-id]").forEach(a => {
+    a.href = p + ["app.streamflow.finance", "contract", "solana", "mainnet", a.dataset.id].join(s);
+  });
+  document.getElementById("cp").onclick = async () => {
+    const st = document.getElementById("st");
+    try {
+      await navigator.clipboard.writeText(ca);
+      st.textContent = "Adresse kopiert.";
+    } catch {
+      const r = document.createRange();
+      r.selectNodeContents(caEl);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(r);
+      st.textContent = "Adresse markiert – bitte kopieren.";
+    }
+  };
+</script>
 </body>
 </html>
